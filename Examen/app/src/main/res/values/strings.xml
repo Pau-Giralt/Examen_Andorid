@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">My Application</string>
+    <string name="família">Família</string>
+    <string name="feina">Feina</string>
+    <string name="personal">Personal</string>
+    <string name="totes">Totes</string>
 </resources>
